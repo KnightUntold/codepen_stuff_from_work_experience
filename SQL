@@ -1,0 +1,35 @@
+SQL
+
+structured query language
+
+common database systems
+
+    MySQL
+    Microsoft SQL server
+    Oracle
+    PostgreSQL
+    SQLlite
+
+* - means you want all the infomation from the tables columns back
+
+SELECT * FROM [table name]; selects all the infomation from a a column (not good for large databases)
+
+SELECT [column name], [column name 2] FROM [table]; - select a certain column(s) from a table
+
+SELECT [column name] AS [chosen name] FROM [table]; - can change the name of the column for presentation of data. multiple words need quotes of there will be a syntax error (can differ in different SQL settings). it is also optional to add AS
+
+SELECT * FROM [table name] WHERE [column name] = [column data]; - gets rows with specific column data (eg a year)
+
+equality operators - = [equal to], != [not equal to]
+
+relational operators - < [less than], > [more than], <= [less than or equal to] >= [more than or equal to]
+
+AND/ OR - a way to add more then one condition to search for something
+
+IN () - lets you select multiple pieces of column data in one column to search for. [put NOT before for all data, not in the selected list]
+
+BETWEEN - get a range of values between 2. BETWEEN [min value] AND [max value];
+
+LIKE - gets all values like a phrase but needs a wildcard (%) to work
+
+NULL - when theres no value BUT you cant use it with an equality operator, it has to be used in comjuction with IS

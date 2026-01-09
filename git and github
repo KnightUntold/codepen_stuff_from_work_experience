@@ -1,0 +1,56 @@
+git and github
+git
+
+git is a version control system that is used to keep old versions of your files, it can help prevent massive loss when mistakes happen.
+
+git is used by 70% of developers. why?
+
+    common commands are easy
+    great for collaboration
+    safer then other VCSs
+
+past versions of your projects files are called gits.
+
+git commands
+
+    git --help: help on using git
+    git clone, git init: set up new repositories
+    git add, git status, git commit: used when commiting new versions of files
+    git log: view a list of old commits (shows author user and email, date commited) adding -p will show each line that was added into the file (scroll up and down with arrow keys, q to exit)
+    git mv and git rm: move and remove files tracked by git
+    git push, git pull; synchronize commits with remote repositories
+    git status: shows the current status of the repositiory
+    git add: adds a new file to be commited to the repository
+    git commit (-m): commits the version to the repository -m adds a message that you enter after it so you know what changes you made. without -m when you commit it open a message prompt so you can add gthe name on.
+    git config --global user.email "email here": adds an email so that the changes you made are linked back to you. YOU NEED THIS TO COMMIT STUFF
+    git config --global user.name "username here": adds your username (also need this to commit stuff)
+    git diff: shows the newest difference between the last 2 different new lines (+), removed lines (-), changed lines will have (-) infront of old version, (+) in front of new one. adding --staged will compare staged changes against your latest commit
+    git rm: removes a file from the git repo
+    git mv: moves the file to another one
+    git reset HEAD (file): undo a staged file
+    git checkout -- (file): discards file changes (cannot be restored if not previously commited). can also be used to restore deleted files
+    git revert (SHA here or HEAD for thec most recent commit)
+    git clone (old directory) (new directory): clones the old directory to a new one.
+    git remote: gives us a list of remote repos, default one is called origin
+    git pull: lets you pull from other repos
+    git branch: gives you the names of different git branches. defaukt name is * master, add a branch name to make a new branch.
+    git checkout: checks out to the branch we want. adding -b can make and checkout the branch in one command
+
+unix-like systems standard commands
+
+    ls: lists files and directories within the current directory
+    ls -a: -a means list all so it will show all the files in the directory including the hidden ones (eg .git)
+    cd (directory name): change directory (used to open the directory). add .. to go to the parent directory ../name can let you swap from one directory to another of the same value
+    rm: removes a file from the repo
+
+github
+
+git hub is an example of a code hosting service. it is currently the most popular ones. similar alternatives include BitBucket and GitLab.
+
+pushing a commit to github
+
+git remote add origin (github link)
+
+git push -u origin master: pushes the repo to the github one, -u means upstream which pushes everything upstream towards the github repo. includng all future changes.
+
+git will ask for your githun user and password to push it to the repo
